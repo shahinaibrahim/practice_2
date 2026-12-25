@@ -25,7 +25,7 @@ def password_gen():
     password = "".join(map(str, password_list))
     pass_entry.insert(0,password)
     print(password)
-    pyperclip.copy(password)
+    pyperclip.copy(password) #--------Adding/Saving password to clipboard---------
 
 
 
